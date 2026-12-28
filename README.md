@@ -12,3 +12,33 @@
 
 관련: [Basic](https://github.com/philgoose/calculator-basic) · [V1](https://github.com/philgoose/calculator-app-v1) · [V2](https://github.com/philgoose/calculator-app-v2) · [V3](https://github.com/philgoose/calculator-app-v3)
 
+## 2026-12-28 · 사용자 중심 개선
+
+사칙연산과 가상 그릭·민감도 모델을 학습합니다.
+
+**[사용 안내 및 직접 검수 도구 열기](guide.html)** — 단계별 시나리오, 검수 체크리스트, 검수 TXT 내려받기.
+
+### 실제 사용 흐름
+1. 기초 계산
+2. 변수 변경
+3. 곡선 변화 확인
+4. 입력 가정 기록
+
+### 검수할 항목
+- [ ] 0 나누기
+- [ ] 비정상 나머지
+- [ ] 그래프 축·단위
+- [ ] 가상 데이터
+
+### 사용 범위
+실제 모델 가격이나 투자 권고가 아닙니다.
+
+공식 원문 확인: [KRX 정보데이터시스템](https://data.krx.co.kr/) · [금융감독원 DART](https://dart.fss.or.kr/)
+
+### UI/UX 참고 자료
+- [Primer CSS](https://github.com/primer/css) — 디자인 토큰과 명확한 컨트롤 계층 참고 (MIT).
+- [Tabler](https://github.com/tabler/tabler) — 반응형 대시보드·카드·상태 표시 패턴 참고.
+- [W3C WCAG 2.2: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible), [Target Size](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) — 키보드 초점과 조작 대상 크기 참고.
+
+위 자료의 설계 원칙만 참고하여 자체 코드를 작성했으며 원본 UI·이미지·라이브러리 코드의 복제나 새로운 외부 의존성 추가는 하지 않았습니다.
+
